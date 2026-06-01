@@ -1,0 +1,10 @@
+.env
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.db
+backend/storage/receipts/*
+backend/storage/reports/*
+backend/storage/temporary/*
+backend/logs/*.log
